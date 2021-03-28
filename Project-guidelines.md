@@ -5,7 +5,7 @@ The project runs on Python 3. In particular, the website relies on Django 3.1. P
 For a general introduction to coding best practices, see [this link](https://realpython.com/python-code-quality/).
 
 ### Tests
-As a general good coding practice, the code should have as much tests as possible. Remember that it is better to have one more test than necessary than one less. In order for a pull request to be approved, it must pass all tests. Please write all the tests you need using the testing suite included in Django. You can run the tests with `make test`.
+The code should have as many tests as possible. Remember that it is better to have one more test than necessary than one less. In order for a pull request to be approved, it must pass all tests. Please write all the tests you need using the testing suite included in Django. You can run the tests with `make test`.
 
 ### Linter
 The project follows [PEP 8](https://pep8.org/) for coding style conventions and [PEP 257](https://www.python.org/dev/peps/pep-0257/) for docstrings conventions. As an exception to the original conventions, the maximum line length is extended to 180 characters.
