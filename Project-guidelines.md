@@ -1,5 +1,5 @@
 # Project guidelines
-The project runs on Python 3. In particular, the website relies on Django 3.1. Please stick to the following guidelines.
+The project runs on `Python 3`. In particular, the website relies on `Django 3.1.8`. Please stick to the following guidelines.
 
 ## Coding
 For a general introduction to coding best practices, see [this link](https://realpython.com/python-code-quality/).
@@ -10,13 +10,13 @@ The code should have as many tests as possible. Remember that it is better to ha
 ### Linter
 The project follows [PEP 8](https://pep8.org/) for coding style conventions and [PEP 257](https://www.python.org/dev/peps/pep-0257/) for docstrings conventions. As an exception to the original conventions, the maximum line length is extended to 180 characters.
 
-In order for a merge to be approved, it must pass lint tests. We use `flake8` for stylistic and logical tests and `pydocstyle` for docstring stylistic tests. You can run the lint tests with `make lint`.
+In order for a merge to be approved, it must pass lint tests. We use `flake8` for stylistic and logical tests and `pydocstyle` for docstring stylistic tests. You can run the lint tests with `make linter`.
 
 ## Version control
 
 ### Branches management
-The two main branches are `master` and `development`. In particular:
- - `master` contains the stable published code;
+The two main branches are `development` and `production`. In particular:
+ - `production` contains the stable published code;
  - `development` contains the most recent working code (i.e. the most recent functioning code, passing all tests, but not published yet).
 
 You should **never** work directly on these two branches. If you want to develop a new feature, fix a bug, etc. you should always create a new branch. Once you are done and you are sure that the code is passing all tests (`make test`) and all lint tests (`make lint`), you can create a pull request. If possible, **don't approve your own pull requests**.
